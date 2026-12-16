@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/xenstar/xenstar/main/assets/banner.svg" alt="xenstar banner" />
-
 ### Hi there 👋
 
-I'm **xenstar**, a D2C brand founder.
+I'm **xenstar**, a D2C brand founder and Indie Builder.
 
-Building small tools for ecom, focus, and a healthier workday.
+Building small tools for ecom, productivity, and a healthier workday.
 
 [![][d-2-c-brand-founder-shield]][github-link]
 [![][github-followers-shield]][github-link]
