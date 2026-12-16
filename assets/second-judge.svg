@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" role="img" aria-label="Second Judge">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b16"/>
+      <stop offset="1" stop-color="#101a36"/>
+    </linearGradient>
+    <radialGradient id="g" cx="0.84" cy="0.18" r="0.72">
+      <stop offset="0" stop-color="#4059ff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#4059ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <rect width="800" height="440" rx="20" fill="url(#g)"/>
+  <rect x="1" y="1" width="798" height="438" rx="19" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
+  <g transform="translate(500 70)" font-family="Inter, 'Segoe UI', Arial, sans-serif" text-anchor="middle">
+    <rect width="230" height="280" rx="18" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.12"/>
+    <circle cx="115" cy="72" r="32" fill="#4059ff" fill-opacity="0.2" stroke="#4059ff" stroke-opacity="0.55"/>
+    <path d="M100 72l11 11 21-24" fill="none" stroke="#a8b9ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="115" y="132" fill="#8fa8ff" font-size="13" font-weight="700" letter-spacing="2">JUDGMENT LAYER</text>
+    <rect x="26" y="152" width="178" height="32" rx="16" fill="#c7ff4a" fill-opacity="0.1" stroke="#c7ff4a" stroke-opacity="0.28"/>
+    <text x="115" y="173" fill="#d8ff7a" font-size="13" font-weight="600">verify · screen · review</text>
+    <rect x="26" y="196" width="178" height="32" rx="16" fill="#4059ff" fill-opacity="0.16" stroke="#4059ff" stroke-opacity="0.42"/>
+    <text x="115" y="217" fill="#a8b9ff" font-size="13" font-weight="600">12 typed MCP tools</text>
+    <text x="115" y="258" fill="#9fb0d0" font-size="12">fail-closed by default</text>
+  </g>
+  <text x="70" y="292" fill="#ffffff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-1">Second Judge</text>
+  <text x="70" y="336" fill="#aebbd6" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20">Your agent shouldn't grade its own homework.</text>
+  <rect x="70" y="366" width="286" height="36" rx="18" fill="#4059ff" fill-opacity="0.16" stroke="#4059ff" stroke-opacity="0.45"/>
+  <text x="90" y="390" fill="#a8b9ff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600">⚖️ Free MIT · 12 typed MCP tools</text>
+</svg>

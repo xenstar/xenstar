@@ -15,8 +15,9 @@ Building small tools for ecom, productivity, and a healthier workday.
 
 ### ⭐️ Projects
 
-| [**🕌 Salaat Time**][salaat-time-link]<br/>Keeps Salah in front of you through busy days, with persistent reminders.<br/><br/>[![][salaat-time-stars-shield]][salaat-time-link] | <img width="420" src="https://raw.githubusercontent.com/xenstar/xenstar/main/assets/salaat-time.svg" alt="Salaat Time" /> |
+| [**⚖️ Second Judge**][second-judge-link]<br/>Independent judgment layer for coding agents - 12 typed MCP tools that verify claims, screen untrusted input, and review work before saying "done".<br/><br/>[![][second-judge-stars-shield]][second-judge-link] | <img width="420" src="https://raw.githubusercontent.com/xenstar/xenstar/main/assets/second-judge.svg" alt="Second Judge" /> |
 | :--- | :--- |
+| [**🕌 Salaat Time**][salaat-time-link]<br/>Keeps Salah in front of you through busy days, with persistent reminders.<br/><br/>[![][salaat-time-stars-shield]][salaat-time-link] | <img width="420" src="https://raw.githubusercontent.com/xenstar/xenstar/main/assets/salaat-time.svg" alt="Salaat Time" /> |
 | [**💬 MotivateMe**][motivate-me-link]<br/>A new-tab extension that shows your own quotes, reminders, and affirmations.<br/><br/>[![][motivate-me-stars-shield]][motivate-me-link] | <img width="420" src="https://raw.githubusercontent.com/xenstar/xenstar/main/assets/motivate-me.svg" alt="MotivateMe" /> |
 | [**🧍 sitstandgo**][sitstandgo-link]<br/>A small Windows app that reminds you to sit, stand, and move on the 20-8-2 rule.<br/><br/>[![][sitstandgo-stars-shield]][sitstandgo-link] | <img width="420" src="https://raw.githubusercontent.com/xenstar/xenstar/main/assets/sitstandgo.svg" alt="sitstandgo" /> |
 
@@ -25,7 +26,7 @@ Building small tools for ecom, productivity, and a healthier workday.
 | ![][aggregator-shield] | [![][codex-shield]][codex-link] |
 | :--- | :--- |
 | ![][ai-coding-shield] | [![][codex-gui-shield]][codex-gui-link] [![][opencode-shield]][opencode-link] [![][lobehub-shield]][lobehub-link] |
-| ![][mcp-shield] | [![][jev-mcp-shield]][jev-mcp-link] [![][exa-shield]][exa-link] [![][tinyfish-shield]][tinyfish-link] [![][treg-shield]][treg-link] [![][context-7-shield]][context-7-link] [![][grep-app-shield]][grep-app-link] [![][openviking-shield]][openviking-link] [![][codegraph-shield]][codegraph-link] |
+| ![][mcp-shield] | [![][second-judge-shield]][second-judge-link] [![][exa-shield]][exa-link] [![][tinyfish-shield]][tinyfish-link] [![][treg-shield]][treg-link] [![][context-7-shield]][context-7-link] [![][grep-app-shield]][grep-app-link] [![][openviking-shield]][openviking-link] [![][codegraph-shield]][codegraph-link] |
 | ![][workflow-shield] | [![][google-web-guidance-shield]][google-web-guidance-link] [![][gsd-shield]][gsd-link] [![][backlog-md-shield]][backlog-md-link] [![][agent-browser-shield]][agent-browser-link] [![][bsk-shield]][bsk-link] |
 | ![][task-management-shield] | [![][clickup-shield]][clickup-link] [![][dida-365-shield]][dida-365-link] [![][super-productivity-shield]][super-productivity-link] |
 | ![][design-shield] | [![][canva-shield]][canva-link] |
@@ -52,6 +53,9 @@ If something here saves you time, star it or open an issue. Always building.
 [github-followers-shield]: https://img.shields.io/github/followers/xenstar?labelColor=black&color=ffcb47&logo=github&logoColor=white&style=flat-square
 [github-link]: https://github.com/xenstar
 
+[second-judge-link]: https://github.com/xenstar/second-judge
+[second-judge-stars-shield]: https://img.shields.io/github/stars/xenstar/second-judge?labelColor=black&color=ffcb47&logoColor=white&style=flat-square
+
 [salaat-time-link]: https://github.com/xenstar/Salaat-Time-V4
 [salaat-time-stars-shield]: https://img.shields.io/github/stars/xenstar/Salaat-Time-V4?labelColor=black&color=ffcb47&logo=github&logoColor=white&style=flat-square
 [motivate-me-link]: https://github.com/xenstar/MotivateMe
@@ -74,8 +78,7 @@ If something here saves you time, star it or open an issue. Always building.
 [lobehub-shield]: https://img.shields.io/badge/-LobeHub-black?labelColor=black&style=flat-square
 [lobehub-link]: https://github.com/lobehub/lobehub
 
-[jev-mcp-shield]: https://img.shields.io/badge/-Jev%20MCP-black?labelColor=black&style=flat-square
-[jev-mcp-link]: https://github.com/xenstar/jev-mcp
+[second-judge-shield]: https://img.shields.io/badge/-Second%20Judge-black?labelColor=black&style=flat-square
 [exa-shield]: https://img.shields.io/badge/-Exa-black?labelColor=black&style=flat-square
 [exa-link]: https://github.com/exa-labs/exa-mcp-server
 [tinyfish-shield]: https://img.shields.io/badge/-TinyFish-black?labelColor=black&style=flat-square
