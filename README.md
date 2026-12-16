@@ -26,7 +26,7 @@ Building small tools for ecom, productivity, and a healthier workday.
 | :--- | :--- |
 | ![][ai-coding-shield] | [![][codex-gui-shield]][codex-gui-link] [![][opencode-shield]][opencode-link] [![][lobehub-shield]][lobehub-link] |
 | ![][mcp-shield] | [![][jev-mcp-shield]][jev-mcp-link] [![][exa-shield]][exa-link] [![][tinyfish-shield]][tinyfish-link] [![][treg-shield]][treg-link] [![][context-7-shield]][context-7-link] [![][grep-app-shield]][grep-app-link] [![][openviking-shield]][openviking-link] [![][codegraph-shield]][codegraph-link] |
-| ![][workflow-shield] | [![][google-web-guidance-shield]][google-web-guidance-link] [![][gsd-shield]][gsd-link] [![][context-mode-shield]][context-mode-link] [![][backlog-md-shield]][backlog-md-link] [![][agent-browser-shield]][agent-browser-link] [![][browsemux-shield]][browsemux-link] |
+| ![][workflow-shield] | [![][google-web-guidance-shield]][google-web-guidance-link] [GSD](https://github.com/open-gsd/gsd-core) [![][context-mode-shield]][context-mode-link] [Backlog.md](https://github.com/MrLesk/Backlog.md) [![][agent-browser-shield]][agent-browser-link] [![][browsemux-shield]][browsemux-link] |
 | ![][task-management-shield] | [![][dida-365-shield]][dida-365-link] [![][super-productivity-shield]][super-productivity-link] |
 
 ### 📊 GitHub Stats
@@ -89,12 +89,8 @@ If something here saves you time, star it or open an issue. Always building.
 
 [google-web-guidance-shield]: https://img.shields.io/badge/-Google%20Web%20Guidance-black?labelColor=black&logo=google&logoColor=white&style=flat-square
 [google-web-guidance-link]: https://github.com/GoogleChrome/modern-web-guidance
-[gsd-shield]: https://raw.githubusercontent.com/xenstar/xenstar/main/assets/gsd.svg
-[gsd-link]: https://github.com/open-gsd/gsd-core
 [context-mode-shield]: https://img.shields.io/badge/-Context-Mode-black?labelColor=black&style=flat-square
 [context-mode-link]: https://github.com/mksglu/context-mode
-[backlog-md-shield]: https://raw.githubusercontent.com/xenstar/xenstar/main/assets/backlog-md.svg
-[backlog-md-link]: https://github.com/MrLesk/Backlog.md
 [agent-browser-shield]: https://img.shields.io/badge/-agent-browser-black?labelColor=black&style=flat-square
 [agent-browser-link]: https://github.com/vercel-labs/agent-browser
 [browsemux-shield]: https://img.shields.io/badge/-Browsemux-black?labelColor=black&style=flat-square
