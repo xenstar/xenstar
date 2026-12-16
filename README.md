@@ -27,7 +27,7 @@ Building small tools for ecom, productivity, and a healthier workday.
 | ![][ai-coding-shield] | [![][codex-gui-shield]][codex-gui-link] [![][opencode-shield]][opencode-link] [![][lobehub-shield]][lobehub-link] |
 | ![][mcp-shield] | [![][jev-mcp-shield]][jev-mcp-link] [![][exa-shield]][exa-link] [![][tinyfish-shield]][tinyfish-link] [![][treg-shield]][treg-link] [![][context-7-shield]][context-7-link] [![][grep-app-shield]][grep-app-link] [![][openviking-shield]][openviking-link] [![][codegraph-shield]][codegraph-link] |
 | ![][workflow-shield] | [![][google-web-guidance-shield]][google-web-guidance-link] [![][gsd-shield]][gsd-link] [![][backlog-md-shield]][backlog-md-link] [![][agent-browser-shield]][agent-browser-link] [![][bsk-shield]][bsk-link] |
-| ![][task-management-shield] | [![][clickup-shield]][clickup-link] |
+| ![][task-management-shield] | [![][clickup-shield]][clickup-link] [![][dida-365-shield]][dida-365-link] [![][super-productivity-shield]][super-productivity-link] |
 | ![][design-shield] | [![][canva-shield]][canva-link] |
 | ![][video-shield] | [![][capcut-shield]][capcut-link] |
 | ![][documents-shield] | [![][affine-shield]][affine-link] [![][clickup-docs-shield]][clickup-docs-link] |
@@ -109,6 +109,10 @@ If something here saves you time, star it or open an issue. Always building.
 
 [clickup-shield]: https://img.shields.io/badge/-ClickUp-black?labelColor=black&style=flat-square
 [clickup-link]: https://clickup.com/
+[dida-365-shield]: https://img.shields.io/badge/-Dida365-black?labelColor=black&style=flat-square
+[dida-365-link]: https://www.dida365.com
+[super-productivity-shield]: https://img.shields.io/badge/-Super%20Productivity-black?labelColor=black&style=flat-square
+[super-productivity-link]: https://github.com/super-productivity/super-productivity
 [clickup-docs-shield]: https://img.shields.io/badge/-ClickUp%20Docs-black?labelColor=black&style=flat-square
 [clickup-docs-link]: https://clickup.com/features/docs
 [canva-shield]: https://img.shields.io/badge/-Canva-black?labelColor=black&style=flat-square
