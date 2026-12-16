@@ -26,8 +26,12 @@ Building small tools for ecom, productivity, and a healthier workday.
 | :--- | :--- |
 | ![][ai-coding-shield] | [![][codex-gui-shield]][codex-gui-link] [![][opencode-shield]][opencode-link] [![][lobehub-shield]][lobehub-link] |
 | ![][mcp-shield] | [![][jev-mcp-shield]][jev-mcp-link] [![][exa-shield]][exa-link] [![][tinyfish-shield]][tinyfish-link] [![][treg-shield]][treg-link] [![][context-7-shield]][context-7-link] [![][grep-app-shield]][grep-app-link] [![][openviking-shield]][openviking-link] [![][codegraph-shield]][codegraph-link] |
-| ![][workflow-shield] | [![][google-web-guidance-shield]][google-web-guidance-link] [![][gsd-shield]][gsd-link] [![][context-mode-shield]][context-mode-link] [![][backlog-md-shield]][backlog-md-link] [![][agent-browser-shield]][agent-browser-link] [![][browsemux-shield]][browsemux-link] |
-| ![][task-management-shield] | [![][dida-365-shield]][dida-365-link] [![][super-productivity-shield]][super-productivity-link] |
+| ![][workflow-shield] | [![][google-web-guidance-shield]][google-web-guidance-link] [![][gsd-shield]][gsd-link] [![][backlog-md-shield]][backlog-md-link] [![][agent-browser-shield]][agent-browser-link] [![][bsk-shield]][bsk-link] |
+| ![][task-management-shield] | [![][clickup-shield]][clickup-link] |
+| ![][design-shield] | [![][canva-shield]][canva-link] |
+| ![][video-shield] | [![][capcut-shield]][capcut-link] |
+| ![][documents-shield] | [![][affine-shield]][affine-link] [![][clickup-docs-shield]][clickup-docs-link] |
+| ![][daily-shield] | [![][brave-shield]][brave-link] [![][activitywatch-shield]][activitywatch-link] [![][vmware-shield]][vmware-link] |
 
 ### 📊 GitHub Stats
 
@@ -91,16 +95,31 @@ If something here saves you time, star it or open an issue. Always building.
 [google-web-guidance-link]: https://github.com/GoogleChrome/modern-web-guidance
 [gsd-shield]: https://raw.githubusercontent.com/xenstar/xenstar/main/assets/gsd.svg
 [gsd-link]: https://github.com/open-gsd/gsd-core
-[context-mode-shield]: https://img.shields.io/badge/-Context--Mode-black?labelColor=black&style=flat-square
-[context-mode-link]: https://github.com/mksglu/context-mode
+[bsk-shield]: https://img.shields.io/badge/-BSK-black?labelColor=black&style=flat-square
+[bsk-link]: https://github.com/Tencent/BrowserSkill
 [backlog-md-shield]: https://raw.githubusercontent.com/xenstar/xenstar/main/assets/backlog-md.svg
 [backlog-md-link]: https://github.com/MrLesk/Backlog.md
 [agent-browser-shield]: https://img.shields.io/badge/-agent--browser-black?labelColor=black&style=flat-square
 [agent-browser-link]: https://github.com/vercel-labs/agent-browser
-[browsemux-shield]: https://img.shields.io/badge/-Browsemux-black?labelColor=black&style=flat-square
-[browsemux-link]: https://github.com/xenstar/browsemux
 
-[dida-365-shield]: https://img.shields.io/badge/-Dida365-black?labelColor=black&style=flat-square
-[dida-365-link]: https://www.dida365.com
-[super-productivity-shield]: https://img.shields.io/badge/-Super%20Productivity-black?labelColor=black&style=flat-square
-[super-productivity-link]: https://github.com/super-productivity/super-productivity
+[design-shield]: https://img.shields.io/badge/-DESIGN-black?labelColor=black&style=flat-square
+[video-shield]: https://img.shields.io/badge/-VIDEO-black?labelColor=black&style=flat-square
+[documents-shield]: https://img.shields.io/badge/-DOCUMENTS-black?labelColor=black&style=flat-square
+[daily-shield]: https://img.shields.io/badge/-DAILY-black?labelColor=black&style=flat-square
+
+[clickup-shield]: https://img.shields.io/badge/-ClickUp-black?labelColor=black&style=flat-square
+[clickup-link]: https://clickup.com/
+[clickup-docs-shield]: https://img.shields.io/badge/-ClickUp%20Docs-black?labelColor=black&style=flat-square
+[clickup-docs-link]: https://clickup.com/features/docs
+[canva-shield]: https://img.shields.io/badge/-Canva-black?labelColor=black&style=flat-square
+[canva-link]: https://www.canva.com/
+[capcut-shield]: https://img.shields.io/badge/-CapCut-black?labelColor=black&style=flat-square
+[capcut-link]: https://www.capcut.com/
+[affine-shield]: https://img.shields.io/badge/-AFFiNE-black?labelColor=black&style=flat-square
+[affine-link]: https://affine.pro/
+[brave-shield]: https://img.shields.io/badge/-Brave-black?labelColor=black&style=flat-square
+[brave-link]: https://brave.com/
+[activitywatch-shield]: https://img.shields.io/badge/-ActivityWatch-black?labelColor=black&style=flat-square
+[activitywatch-link]: https://activitywatch.net/
+[vmware-shield]: https://img.shields.io/badge/-VMware%20Workstation-black?labelColor=black&style=flat-square
+[vmware-link]: https://www.vmware.com/products/workstation-pro.html
