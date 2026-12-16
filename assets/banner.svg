@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380" role="img" aria-label="xenstar">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0d14"/>
+      <stop offset="0.55" stop-color="#101827"/>
+      <stop offset="1" stop-color="#0b1220"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.18" r="0.6">
+      <stop offset="0" stop-color="#4f8cff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#4f8cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.1" cy="1" r="0.55">
+      <stop offset="0" stop-color="#ffcb47" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#ffcb47" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="380" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="380" rx="24" fill="url(#grid)"/>
+  <rect width="1280" height="380" rx="24" fill="url(#glow)"/>
+  <rect width="1280" height="380" rx="24" fill="url(#glow2)"/>
+  <rect x="1" y="1" width="1278" height="378" rx="23" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="84" y="112" fill="#8fa3c7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="4">D2C BRAND FOUNDER · INDIE BUILDER</text>
+  <text x="80" y="212" fill="#ffffff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="96" font-weight="800" letter-spacing="-3">xenstar</text>
+  <text x="84" y="272" fill="#aab8d0" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="400">Small tools for prayer, focus, and a better workday.</text>
+  <g transform="translate(1030 122)">
+    <circle cx="0" cy="0" r="84" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-width="2"/>
+    <circle cx="0" cy="0" r="60" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.1"/>
+    <path d="M0-38L11-12L38-11L17 7L24 34L0 19L-24 34L-17 7L-38-11L-11-12Z" fill="#ffcb47"/>
+  </g>
+  <text x="84" y="334" fill="#5f7190" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" letter-spacing="1">github.com/xenstar</text>
+</svg>

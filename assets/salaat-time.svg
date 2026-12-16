@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" role="img" aria-label="Salaat Time">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071a15"/>
+      <stop offset="1" stop-color="#0e2f26"/>
+    </linearGradient>
+    <radialGradient id="g" cx="0.85" cy="0.2" r="0.7">
+      <stop offset="0" stop-color="#2fd7a3" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#2fd7a3" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <rect width="800" height="440" rx="20" fill="url(#g)"/>
+  <rect x="1" y="1" width="798" height="438" rx="19" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
+  <g opacity="0.16" fill="none" stroke="#7ef0c8" stroke-width="2">
+    <path d="M520 400V200c0-66 54-120 120-120s120 54 120 120v200"/>
+    <path d="M560 400V210c0-45 36-81 80-81s80 36 80 81v190"/>
+  </g>
+  <g transform="translate(138 110)">
+    <path d="M32 8a34 34 0 1 0 24 58 28 28 0 1 1-24-58z" fill="#7ef0c8"/>
+    <path d="M62 10l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" fill="#ffcb47"/>
+  </g>
+  <text x="70" y="292" fill="#ffffff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-1">Salaat Time</text>
+  <text x="70" y="336" fill="#a9cfc1" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20">Keep Salah in front of you through busy days.</text>
+  <rect x="70" y="366" width="232" height="36" rx="18" fill="#7ef0c8" fill-opacity="0.12" stroke="#7ef0c8" stroke-opacity="0.35"/>
+  <text x="90" y="390" fill="#9ff2d4" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600">🔔 Persistent reminders</text>
+</svg>

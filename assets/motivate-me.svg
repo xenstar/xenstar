@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" role="img" aria-label="MotivateMe">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0e1024"/>
+      <stop offset="1" stop-color="#1d1d4a"/>
+    </linearGradient>
+    <radialGradient id="g" cx="0.8" cy="0.15" r="0.7">
+      <stop offset="0" stop-color="#8b7cff" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#8b7cff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="url(#bg)"/>
+  <rect width="800" height="440" rx="20" fill="url(#g)"/>
+  <rect x="1" y="1" width="798" height="438" rx="19" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
+  <g transform="translate(520 84)" opacity="0.9">
+    <rect width="220" height="150" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.14"/>
+    <rect x="16" y="18" width="188" height="18" rx="6" fill="#ffffff" fill-opacity="0.06"/>
+    <circle cx="28" cy="27" r="4" fill="#ff6b8a"/><circle cx="42" cy="27" r="4" fill="#ffcb47"/><circle cx="56" cy="27" r="4" fill="#55e0a3"/>
+    <text x="28" y="86" fill="#b9b3ff" font-family="Georgia, serif" font-size="44" font-weight="700">“</text>
+    <rect x="66" y="66" width="128" height="10" rx="5" fill="#ffffff" fill-opacity="0.22"/>
+    <rect x="66" y="88" width="96" height="10" rx="5" fill="#ffffff" fill-opacity="0.14"/>
+    <rect x="28" y="112" width="110" height="10" rx="5" fill="#ffcb47" fill-opacity="0.65"/>
+  </g>
+  <text x="70" y="292" fill="#ffffff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-1">MotivateMe</text>
+  <text x="70" y="336" fill="#b6b3d9" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="20">Your quotes and reminders on every new tab.</text>
+  <rect x="70" y="366" width="170" height="36" rx="18" fill="#8b7cff" fill-opacity="0.16" stroke="#8b7cff" stroke-opacity="0.4"/>
+  <text x="90" y="390" fill="#c7bfff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600">✨ New tab extension</text>
+</svg>
