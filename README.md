@@ -91,11 +91,11 @@ If something here saves you time, star it or open an issue. Always building.
 [google-web-guidance-link]: https://github.com/GoogleChrome/modern-web-guidance
 [gsd-shield]: https://raw.githubusercontent.com/xenstar/xenstar/main/assets/gsd.svg
 [gsd-link]: https://github.com/open-gsd/gsd-core
-[context-mode-shield]: https://img.shields.io/badge/-Context-Mode-black?labelColor=black&style=flat-square
+[context-mode-shield]: https://img.shields.io/badge/-Context--Mode-black?labelColor=black&style=flat-square
 [context-mode-link]: https://github.com/mksglu/context-mode
 [backlog-md-shield]: https://raw.githubusercontent.com/xenstar/xenstar/main/assets/backlog-md.svg
 [backlog-md-link]: https://github.com/MrLesk/Backlog.md
-[agent-browser-shield]: https://img.shields.io/badge/-agent-browser-black?labelColor=black&style=flat-square
+[agent-browser-shield]: https://img.shields.io/badge/-agent--browser-black?labelColor=black&style=flat-square
 [agent-browser-link]: https://github.com/vercel-labs/agent-browser
 [browsemux-shield]: https://img.shields.io/badge/-Browsemux-black?labelColor=black&style=flat-square
 [browsemux-link]: https://github.com/xenstar/browsemux
